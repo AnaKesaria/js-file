@@ -1,10 +1,10 @@
 // დავალება 1: ცვლადები
 
 
-let userName = "Ana";          // სტრიქონი
-let userAge = 18;              // რიცხვი
-let isStudent = true;          // ლოგიკური მნიშვნელობა
-let favoriteHobby = null;      // null ან undefined
+let userName = "Ana Kesaria";          // სტრიქონი
+let userAge = 18;                      // რიცხვი
+let isStudent = true;                  // ლოგიკური მნიშვნელობა
+let favoriteHobby = null;              // null ან undefined
 
 console.log("სახელი:", userName);
 console.log("ასაკი:", userAge);
